@@ -1,0 +1,66 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2>Students</h2>
+
+<table class="table table-bordered">
+
+<tr>
+
+<th>Name</th>
+<th>Email</th>
+<th>Department</th>
+<th>Phone</th>
+<th>Address</th>
+<th>Courses</th>
+
+</tr>
+
+{% for student in students %}
+
+<tr>
+
+<td>{{ student.name }}</td>
+
+<td>{{ student.email }}</td>
+
+<td>{{ student.department.name }}</td>
+
+<td>
+
+{% if student.profile %}
+
+{{ student.profile.phone }}
+
+{% endif %}
+
+</td>
+
+<td>
+
+{% if student.profile %}
+
+{{ student.profile.address }}
+
+{% endif %}
+
+</td>
+
+<td>
+
+{% for course in student.courses %}
+
+{{ course.course_name }}<br>
+
+{% endfor %}
+
+</td>
+
+</tr>
+
+{% endfor %}
+
+</table>
+
+{% endblock %}

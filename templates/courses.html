@@ -1,0 +1,36 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2>Courses</h2>
+
+<table class="table table-bordered">
+
+<tr>
+    <th>Course Name</th>
+    <th>Students</th>
+</tr>
+
+{% for course in courses %}
+
+<tr>
+
+<td>{{ course.course_name }}</td>
+
+<td>
+
+{% for student in course.students %}
+
+{{ student.name }}<br>
+
+{% endfor %}
+
+</td>
+
+</tr>
+
+{% endfor %}
+
+</table>
+
+{% endblock %}

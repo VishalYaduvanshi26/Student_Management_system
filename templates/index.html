@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test</title>
+</head>
+<body>
+    <h1>Hello Student Management</h1>
+</body>
+</html>{% extends 'base.html' %}
+
+{% block content %}
+
+<h2>Student Management System</h2>
+
+<hr>
+
+<a href="/students" class="btn btn-primary">Students</a>
+
+<a href="/departments" class="btn btn-success">Departments</a>
+
+<a href="/courses" class="btn btn-warning">Courses</a>
+
+{% endblock %}

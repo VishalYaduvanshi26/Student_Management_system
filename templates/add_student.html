@@ -1,0 +1,47 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2>Add Student</h2>
+
+<form method="POST">
+
+<input class="form-control"
+name="name"
+placeholder="Student Name">
+
+<br>
+
+<input class="form-control"
+name="email"
+placeholder="Email">
+
+<br>
+
+<select
+class="form-control"
+name="department">
+
+{% for department in departments %}
+
+<option value="{{ department.id }}">
+
+{{ department.name }}
+
+</option>
+
+{% endfor %}
+
+</select>
+
+<br>
+
+<button class="btn btn-success">
+
+Save
+
+</button>
+
+</form>
+
+{% endblock %}

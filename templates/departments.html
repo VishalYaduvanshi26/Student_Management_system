@@ -1,0 +1,25 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2>Departments</h2>
+
+<table class="table table-striped">
+
+<tr>
+<th>Department</th>
+<th>Total Students</th>
+</tr>
+
+{% for department in departments %}
+
+<tr>
+<td>{{ department.name }}</td>
+<td>{{ department.students|length }}</td>
+</tr>
+
+{% endfor %}
+
+</table>
+
+{% endblock %}
